@@ -1,0 +1,11 @@
+[project]
+name = "stx"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.adaptacoin]
+path = "contracts/adaptacoin.clar"
+depends_on = []
